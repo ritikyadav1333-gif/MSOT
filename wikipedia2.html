@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            display:flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            height: 65px;
+            width: 1300px;
+            margin: auto;
+        }
+        h2{
+            margin-top: 10px;
+            margin-bottom: 0px;
+            margin-left: -290px;
+        }
+        p{
+            margin-top: 0px;
+            margin-left: -290px;
+        }
+        .search{
+            margin-top: 13px;
+            width: 200px;
+            margin-left: -300px;
+
+        }
+        .button{
+            margin-top: 13px;
+        }
+        .anchor{
+            margin-top: 13px;
+            margin-right: -180px;
+            
+            
+        }
+        a{
+            text-decoration: none;
+            margin-right: 10px;
+        }
+        .content{
+            
+            height: 1500px;
+            margin: auto;
+            width: 1000px;
+            margin-top: 10px;
+            
+        }
+        .heading{
+            display: inline-block;
+        }
+        .main{
+           
+            height: 1500px;
+            width: 990px;
+        }
+        .para1{
+            
+            height: 80px;
+            width: 600px;
+            margin-left: 13px;
+            margin-top: 20px;
+        }
+        .para2{
+            
+            height: 120px;
+            width: 600px;
+            margin-left: 13px;
+            margin-top: 20px;
+        }
+        .para3{
+           
+            height: 120px;
+            width: 600px;
+            margin-left: 13px;
+            margin-top: 20px;
+        }
+        .description{
+            
+            height: 750px;
+            width: 600px;
+            margin-top: 40px;
+            margin-left: 13px;
+        }
+        .pa{
+            font-size: 16px;
+        }
+        .right{
+            border: 1px solid black;
+            height: 910px;
+            width: 350px;
+            margin-top: -1400px;
+            margin-left: 630px;
+        }
+        .div1{
+            
+            height: 100px;
+            width: 325px;
+            margin-top: 10px;
+            margin-left: 10px;
+            background-color: beige;
+            text-align: center;
+        }
+        .line{
+            border: 2px solid black;
+            height: 20px;
+            width: 280px;
+            margin-left: 20px;
+            margin-top: -10px;
+            display: flex;
+            flex-direction: row;
+        }
+        .lc{
+            border: 1px solid black;
+            height: 20px;
+            width: 120px;
+            color: rgb(91, 64, 198);
+        }
+        .lc1{
+            flex-grow: 1.5;
+            background-color: burlywood;
+        }
+        .lc2{
+            background-color: rgb(63, 161, 63);
+        }
+        .lc3{
+            background-color: teal;
+        }
+        .lc4{
+            background-color: rgb(109, 225, 211);
+        }
+        .lc5{
+            background-color: rgb(146, 68, 68);
+        }
+        .lc6{
+            background-color: rgb(95, 174, 174);
+        }
+        .lc7{
+            background-color: red;
+        }
+        .lc8{
+            background-color:purple;
+        }
+        .lc9{
+            background-color: rgb(90, 182, 213);
+        }
+        .lc10{
+            background-color: rgb(160, 228, 58);
+        }
+        .lc11{
+            background-color: rgb(223, 154, 26);
+        }
+        .lc12{
+            background-color: yellow;
+            flex-shrink: 2;
+        }
+        .div2{
+           
+            height: 175px;
+            width: 325px;
+            margin-top: 3px;
+            margin-left: 10px;
+            background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Peacock_Plumage.jpg/500px-Peacock_Plumage.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        .div3{
+           
+            width: 325px;
+            height: 25px;
+            margin-left: 10px;
+            text-align: center;
+            font-size: 19px;
+            margin-top: 5px;
+            background-color: beige;
+            color: rgb(91, 64, 198);
+        }
+        .table{
+            
+            width: 325px;
+            height: 300px;
+            margin-left: 10px;
+            margin-top: 10px;
+        }
+        .div4{
+            
+            width: 325px;
+            height: 25px;
+            margin-left: 10px;
+            text-align: center;
+            font-size: 19px;
+            margin-top: 5px;
+            background-color: beige;
+        }
+        .div5{
+            
+            width: 325px;
+            height: 50px;
+            margin-left: 10px;
+            text-align: center;
+            font-size: 19px;
+            margin-top: 5px;
+            background-color: beige;
+
+        }
+        .two{
+            border: 1px solid black;
+            width: 350px;
+            height: 200px;
+            margin-left: 630px;
+            margin-top: 20px;
+            background-color: rgba(225,225, 225,0.4);
+        }
+        .img{
+            
+            width: 340px;
+            height: 150px;
+            margin-top: 4px;
+            margin-left: 5px;
+            background-image:url("https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Magnificent_Peafowl.jpg/500px-The_Magnificent_Peafowl.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        .text1{
+            
+            width: 300px;
+            height: 40px;
+            text-align: center;
+            margin-left: 20px;
+        }
+        
+       
+       
+        
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <div class="image">
+            <img src="https://en.wikipedia.org/static/images/icons/wikipedia.png" alt="" style="height: 50px; width: 50px; margin-top: 10px;margin-left: -140px;">
+
+        </div>
+        <div class="text">
+            <h2>WIKIPEDIA</h2>
+            <p>The Free Encylopedia</p>
+        </div>
+        <div class="search">
+            <label for="">
+                <input type="text" name="" id="" placeholder="Search Wikipedia" style="width: 399px;">
+            </label>
+        </div>
+        <div class="button">
+            <button>Search</button>
+        </div>
+        <div class="anchor">
+            <a href="">Donate</a>
+            <a href="">Create</a>
+            <a href="">account</a>
+            <a href="">Log in</a>
+        </div>
+
+    </div> 
+    <div class="content">
+       <div>
+        <h1 class="heading" style="margin-left: 12px;">Peafowl</h1>
+       </div>
+       <div>
+        <h4 class="heading" style="float: right; margin-top: -50px; color: blue;">66 languages</h4>
+       </div>
+       <hr>
+       <div>
+        <p style="text-align: center; margin-left: -900px; color: blue; margin-top: 17px;">Article Talk</p>
+       </div>
+       <div>
+        <pre style="height: 0px;">
+        <p style="text-align: center; float: right; margin-top: -37px;color: blue;">Read   Edit  View History  Tools </p>
+       </pre>
+       </div>
+       <hr>
+       <div class="main">
+            <div style="margin-left: 12px;">From Wikipedia, the free encyclopedia</div>
+            <div style="margin-left: 150px; margin-top: 35px;">"Peacock" redirects here. For the streaming service, see Peacock (streaming service). For other uses, see Peacock (disambiguation).</div>
+            
+            <div class="para1">Peafowl is a common name for two bird species of the genus Pavo and one species of the closely related genus Afropavo within the tribe Pavonini of the family Phasianidae (the pheasants and their allies). Male peafowl are referred to as peacocks, and female peafowl are referred to as peahens.</div>
+            <div class="para2">The two Asiatic species are the blue or Indian peafowl originally from the Indian subcontinent, and the green peafowl from Southeast Asia. The third peafowl species, the Congo peafowl, is native only to the Congo Basin. Male peafowl are known for their piercing calls and their extravagant plumage. The latter is especially prominent in the Asiatic species, which have an eye-spotted "tail" or "train" of covert feathers, which they display as part of a courtship ritual.</div>
+            <div class="para3">The functions of the elaborate iridescent coloration and large "train" of peacocks have been the subject of extensive scientific debate. Charles Darwin suggested that they served to attract females, and the showy features of the males had evolved by sexual selection. More recently, Amotz Zahavi proposed in his handicap principle that these features acted as honest signals of the males' fitness, since less-fit males would be disadvantaged by the difficulty of surviving with such large and conspicuous structures.</div>
+            <div class="description" style="font-size: 30px; display: inline-block;" >
+              Description
+              <div style="display: inline-block; font-size: 15px;">  [ edit ]</div>
+              <hr>
+              <div class="pa">The Indian peacock (Pavo cristatus) has iridescent blue and green plumage, mostly metal-like blue and green. In both species, females are a little smaller than males in terms of weight and wingspan, but males are significantly longer due to the "tail", also known as a "train".[1] The peacock train consists not of tail quill feathers but highly elongated upper tail coverts. These feathers are marked with eyespots, best seen when a peacock fans his tail. All species have a crest atop the head. The Indian peahen has a mixture of dull grey, brown, and green in her plumage. The female also displays her plumage to ward off female competition or signal danger to her young.</div>
+              <div class="pa" style="margin-top: 20px;">Male green peafowls (Pavo muticus) have green and bronze or gold plumage, and black wings with a sheen of blue. Unlike Indian peafowl, the green peahen is similar to the male, but has shorter upper tail coverts, a more coppery neck, and overall less iridescence. Both males and females have spurs.[2][page needed]</div> 
+              <div class="pa" style="margin-top: 20px;">The Congo peacock (Afropavo congensis) male does not display his covert feathers, but uses his actual tail feathers during courtship displays. These feathers are much shorter than those of the Indian and green species, and the ocelli are much less pronounced. Females of the Indian and African species are dull grey and/or brown.</div>
+              <div class="pa" style="margin-top: 20px;">Chicks of both sexes in all the species are cryptically colored. They vary between yellow and tawny, usually with patches of darker brown or light tan and "dirty white" ivory.</div>
+              <div class="pa" style="margin-top: 20px;">Mature peahens have been recorded as suddenly growing typically male peacock plumage and making male calls.[3] Research has suggested that changes in mature birds are due to a lack of estrogen from old or damaged ovaries, and that male plumage and calls are the default unless hormonally suppressed.[4]</div>
+              <div class="pa" style="margin-top: 20px">As with many birds, vibrant iridescent plumage colors are not primarily pigments, but structural coloration. Optical interference of Bragg reflections, from regular, periodic nanostructures of the barbules (fiber-like components) of the feathers, produce the peacock's colors.[5] Slight changes to the spacing of the barbules result in different colors. Brown feathers are a mixture of red and blue: one color is created by the periodic structure and the other is created by a Fabry–Pérot interference peak from reflections from the outer and inner boundaries. Color derived from physical structure rather than pigment can vary with viewing angle, causing iridescence.[6]</div>
+            </div>  
+       </div>
+       <div class="right">
+            <div class="div1">
+                <h3 style="margin-top: 3px;">Peafowl</h3>
+                <h5 style="margin-top:-20px;">Temporal range: 3-0 Ma</h5>
+                <div class="line">
+                    <div class="lc lc1">PreC</div>
+                    <div class="lc lc2">c</div>
+                    <div class="lc lc3">O</div>
+                    <div class="lc lc4">S</div>
+                    <div class="lc lc5">D</div>
+                    <div class="lc lc6">C</div>
+                    <div class="lc lc7">P</div>
+                    <div class="lc lc8">T</div>
+                    <div class="lc lc9">J</div>
+                    <div class="lc lc10">K</div>
+                    <div class="lc lc11">Pg</div>
+                    <div class="lc lc12">N</div>
+                </div>
+                <div style="margin-top: 5px; font-size: 12px;">Late Pilocene - present</div>
+            </div>
+            <div class="div2"></div>
+            <div style="text-align: center; margin-top: 10px;">Indian Peacock displaying his train</div>
+            <div class="div3"><b>Scientific classification</b></div>
+            <div class="table">
+                <table>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Kingdom:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Animalia</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Phylum:</td>
+                        <td style="padding-left: 50px; padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Chordata</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Class:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Aves</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Order:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Galliformes</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Family:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Phasianidea</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Subfamily:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Phasianinae</td>
+                    </tr>
+                    <tr>
+                        <td style="padding-left: 60px;padding-top: 15px;font-size: 20px;">Tribe:</td>
+                        <td style="padding-left: 50px;padding-top: 15px;color: rgb(91, 64, 198);font-size: 20px;">Pavonini</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="div4"><b>Groups included</b></div>
+            <div>
+                <ul>
+                    <li style="color: rgb(91, 64, 198);font-size: 20px;">Pavo</li>
+                    <li style="color: rgb(91, 64, 198);font-size: 20px;">Afropavo</li>
+                </ul>
+            </div>
+            <div class="div5"><b>Cladistically included but traditionally excluded taxa</b></div>
+            <div>
+                <ul>
+                    <li style="color: rgb(91, 64, 198);font-size: 20px;">Rheinaria</li>
+                    <li style="color: rgb(91, 64, 198);font-size: 20px;">Argusianus</li>
+                </ul>
+            </div>
+       </div>
+       <div class="two">
+            <div class="img"></div>
+            <div class="text1">A peacock spreading his tail, displaying his plumage. </div>
+       </div>     
+       
+</body>
+</html>
